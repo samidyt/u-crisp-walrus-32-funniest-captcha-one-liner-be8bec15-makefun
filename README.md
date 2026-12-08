@@ -12,3 +12,6 @@ they are not a robot — to `/output/entry.txt`:
 > You clicked every crosswalk in 0.4 seconds. Real humans hesitate. Please try again, slower, and with feeling.
 
 Run with `python3 main.py`.
+
+The program checks the line first and refuses to write anything but a
+single line of 1-200 characters, so a bad entry never reaches the scorer.

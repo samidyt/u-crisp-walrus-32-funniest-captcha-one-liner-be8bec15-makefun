@@ -12,6 +12,8 @@ OUTPUT_PATH = "/output/entry.txt"
 def main() -> None:
     text = JOKE.strip()
     lines = text.splitlines()
+    # The gate: the scorer only accepts one line of 1-200 characters,
+    # so refuse anything else here instead of writing a bad entry.
     if len(lines) != 1:
         raise SystemExit(f"entry must be exactly one line (got {len(lines)})")
     if not 1 <= len(text) <= 200:
